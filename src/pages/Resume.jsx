@@ -1,3 +1,5 @@
+import "./Resume.css";
+
 function Resume() {
   return (
     <main className="resume-page">
@@ -20,14 +22,16 @@ function Resume() {
             <p className="resume-category">EDUCATION</p>
             <h3>Bachelor of Technology</h3>
             <p>Electrical and Electronics Engineering</p>
-            <span>JNTU K, VTPS · 2018</span>
+            <span>JNTU K, 2018</span>
           </div>
 
           <div className="resume-item">
             <p className="resume-category">SOFTWARE DEVELOPMENT</p>
             <h3>LaunchCode</h3>
             <p>Software Development Program · 2026</p>
-            <span>Java · JavaScript · React · Spring Boot · MySQL</span>
+            <span>
+              Java · JavaScript · React · Spring Boot · MySQL · Git · GitHub
+            </span>
           </div>
 
           <div className="resume-item">
