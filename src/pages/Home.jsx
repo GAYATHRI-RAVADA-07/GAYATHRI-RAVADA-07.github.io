@@ -1,4 +1,5 @@
 import "./Home.css";
+import { Link } from "react-router-dom";
 
 function Home() {
   return (
@@ -21,12 +22,12 @@ function Home() {
           </p>
 
           <div className="hero-buttons">
-            <a href="/projects" className="btn">
+            <Link to="/projects" className="btn">
               Explore My Work
-            </a>
-            <a href="/contact" className="btn btn-outline">
+            </Link>
+            <Link to="/contact" className="btn btn-outline">
               Get in Touch
-            </a>
+            </Link>
           </div>
 
           <p className="hero-note">JAVA · JAVASCRIPT · REACT · SPRING BOOT</p>
