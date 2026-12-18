@@ -1,3 +1,5 @@
+import "./About.css";
+
 function About() {
   return (
     <main className="about-page">
@@ -18,9 +20,9 @@ function About() {
 
               <p>
                 I hold a Bachelor's degree in Electrical and Electronics
-                Engineering from JNTU K, VTPS, graduating in 2018. My interest
-                in technology and problem-solving gradually led me toward
-                software development.
+                Engineering from JNTU K, graduated in 2018. My interest in
+                technology and problem-solving gradually led me toward software
+                development.
               </p>
 
               <p>
