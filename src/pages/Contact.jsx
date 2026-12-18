@@ -1,3 +1,5 @@
+import "./Contact.css";
+
 function Contact() {
   return (
     <main className="contact-page">
@@ -19,7 +21,9 @@ function Contact() {
         <div className="contact-details">
           <div className="contact-item">
             <p>EMAIL</p>
-            <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+            <a href="mailto:YOUR_EMAIL@example.com">
+              gayathri.ravada7@gmail.com
+            </a>
           </div>
 
           <div className="contact-item">
@@ -36,7 +40,7 @@ function Contact() {
           <div className="contact-item">
             <p>LINKEDIN</p>
             <a href="#" target="_blank" rel="noreferrer">
-              Add your LinkedIn profile
+              linkedin.com/in/gayathri-ravada
             </a>
           </div>
         </div>
