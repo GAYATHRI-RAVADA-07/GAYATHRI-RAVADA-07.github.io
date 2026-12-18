@@ -14,10 +14,10 @@
 }
 
 .logo {
-  color: var(--text);
+  color: #171613;
   font-family: var(--heading);
-  font-size: 25px;
-  font-weight: 500;
+  font-size: 28px;
+  font-weight: 600;
   letter-spacing: 0.2px;
   white-space: nowrap;
 }
@@ -33,10 +33,10 @@
 }
 
 .nav-links a {
-  color: var(--text);
+  color: #171613;
   font-family: var(--body);
-  font-size: 15px;
-  font-weight: 500;
+  font-size: 16px;
+  font-weight: 600;
   letter-spacing: 0.3px;
   transition: color 0.25s ease;
 }

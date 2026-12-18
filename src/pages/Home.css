@@ -39,8 +39,9 @@
 
 .hero-description {
   max-width: 650px;
-  color: var(--muted);
+  color: #625e57;
   font-size: 17px;
+  font-weight: 400;
   line-height: 1.8;
   margin-bottom: 35px;
 }
