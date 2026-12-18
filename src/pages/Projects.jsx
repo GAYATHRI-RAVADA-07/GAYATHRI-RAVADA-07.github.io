@@ -1,3 +1,5 @@
+import "./Projects.css";
+
 function Projects() {
   return (
     <main className="projects-page">
